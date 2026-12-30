@@ -68,9 +68,7 @@ egypt-inflation-analysis-2019-2026/
 │   └── Egypt_Inflation_2019_2026_EN.html     # 23-view interactive web dashboard
 ├── presentation/
 │   ├── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf
-│   ├── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pptx
-│   ├── Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf
-│   └── Egypt_Inflation_Analysis_2019_2026_AR_Pro.pptx
+│   └── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pptx
 ├── index.html                                # Same page as web/, served by GitHub Pages
 └── README.md
 ```
@@ -103,7 +101,6 @@ The Power BI report (.pbix) and the Python script are being added.
 ## 🔗 Live Links
 * **Interactive Web App:** https://saad1939.github.io/egypt-inflation-analysis-2019-2026/
 * **English deck (PDF):** [presentation/Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf](presentation/Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf)
-* **Arabic deck (PDF):** [presentation/Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf](presentation/Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf)
 
 ---
 
