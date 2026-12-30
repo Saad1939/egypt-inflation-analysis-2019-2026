@@ -36,14 +36,14 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 | **Real Value of 100 EGP** | **32.69 EGP** | In January 2019 prices (306 EGP needed to match 2019 basket) |
 | **Top Current Drivers (YoY)** | **Housing (22.2%) & Education (20.0%)** | Both now outpace Food & Beverages (12.8% YoY) |
 | **Largest Historical Driver** | **Food & Beverages (42%)** | Lifted the CPI by 82.5 of 195.8 points since 2020 (72.06% of 2023 inflation) |
-| **Urban vs. Rural Shift** | **Urban 14.3% vs. Rural 13.9%** | Rural led during the surge (45/87 months); Urban led every month in the last 12 months |
+| **Urban vs. Rural Shift** | **Urban 14.3% vs. Rural 13.9%** | Rural led during the surge (45/83 months); Urban led every month in the last 12 months |
 
 ---
 
 ## 🏗️ End-to-End Pipeline Architecture
 
-1. **Excel (Single Source of Truth & Verification Layer, [`excel/egypt_cpi_analysis.xlsx`](excel/egypt_cpi_analysis.xlsx)):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
-2. **Python & AI Script (Repeatable Analytics Engine, [`python/inflation_analysis.py`](python/inflation_analysis.py)):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
+1. **Excel (Single Source of Truth & Verification Layer):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
+2. **Python & AI Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
 3. **Power BI (Interactive Executive Dashboard):** 5 executive KPI cards, 5 analytical visuals, and dynamic slicers for Region, Year, Month, and CPI Hierarchy Level (Headline → Division → Group → Sub-group).
 4. **Interactive Web Application (`Egypt_Inflation_2019_2026_EN.html`):** Standalone 23-view dark-mode web experience featuring heatmaps, seasonality analysis, a live Purchasing Power Calculator, and a 72-series Item Explorer.
 5. **Executive Presentation (`Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf` & `.pptx`):** 29-slide narrative from 20,407 raw rows to 10 practical personal-finance recommendations.
@@ -55,18 +55,16 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 ```text
 egypt-inflation-analysis-2019-2026/
 ├── data/
-│   └── cpi_egypt_2019_2026.xlsx              # Plain export of the dataset (20,407 rows, CAPMAS series + computed columns)
+│   └── cpi_egypt_2019_2026.xlsx              # Master dataset (20,407 rows, CAPMAS series + computed columns)
 ├── excel/
-│   ├── egypt_cpi_analysis.xlsx               # Analysis workbook: data sheet, Sheet1 pivot, Q1-Q6 answers
-│   └── README.md                             # What each sheet in that workbook answers
+│   └── README.md                             # Cleaning notes; the workbook itself lives in data/
 ├── power-bi/
 │   ├── egypt_inflation_dashboard.pbix        # The Power BI report
 │   ├── dashboard_preview.png                 # Final dark-theme dashboard screenshot
 │   ├── dashboard_kpis.png                    # The five KPI tiles
 │   └── dashboard_charts.png                  # The five charts
 ├── python/
-│   ├── inflation_analysis.py                 # One script, prints every number in the deck
-│   └── README.md                             # What it prints and how to run it
+│   └── README.md                             # Analysis script being added
 ├── web/
 │   └── Egypt_Inflation_2019_2026_EN.html     # 23-view interactive web dashboard
 ├── presentation/
@@ -75,6 +73,8 @@ egypt-inflation-analysis-2019-2026/
 ├── index.html                                # Same page as web/, served by GitHub Pages
 └── README.md
 ```
+
+The Python script is being added.
 
 ---
 
