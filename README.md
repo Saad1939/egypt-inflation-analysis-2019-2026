@@ -59,6 +59,7 @@ egypt-inflation-analysis-2019-2026/
 ├── excel/
 │   └── README.md                             # Cleaning notes; the workbook itself lives in data/
 ├── power-bi/
+│   ├── egypt_inflation_dashboard.pbix        # The Power BI report
 │   ├── dashboard_preview.png                 # Final dark-theme dashboard screenshot
 │   ├── dashboard_kpis.png                    # The five KPI tiles
 │   └── dashboard_charts.png                  # The five charts
@@ -73,7 +74,7 @@ egypt-inflation-analysis-2019-2026/
 └── README.md
 ```
 
-The Power BI report (.pbix) and the Python script are being added.
+The Python script is being added.
 
 ---
 
