@@ -1,0 +1,111 @@
+# 📉 Egypt Inflation & Purchasing Power Analysis (2019–2026)
+
+> **🏆 1st Place Winner — NTI Graduation Project**  
+> **From 20,407 Rows of CPI Data to Actionable Financial Decisions**
+
+![Tools](https://img.shields.io/badge/Excel-Data_Verification-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Analytics_%26_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-Executive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Web App](https://img.shields.io/badge/Web_App-23_Interactive_Views-0F1830?style=for-the-badge&logo=html5&logoColor=white)
+
+---
+
+## 💡 The Core Question
+
+> *"If you pull a 100 EGP bill out of your pocket today, is it the same 100 EGP from 2019?"*  
+> Same paper. Same color. Same design. **Completely different value.**
+
+By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EGP** in January 2019 prices — meaning what cost **100 EGP** in January 2019 requires **306 EGP** today.
+
+---
+
+## 📊 Executive Power BI Dashboard
+
+![Egypt Inflation Power BI Dashboard](power-bi/dashboard_preview.png)
+
+---
+
+## 🔍 Key Analytical Findings (Jan 2019 – Nov 2026)
+
+| Metric | Value | Context |
+| :--- | :---: | :--- |
+| **Dataset Scope** | **20,407 rows** | 95 months · 12 CPI divisions · 3 scopes (Total, Urban, Rural) |
+| **Headline CPI Index (Nov 2026)** | **301.028** | Tripled since Jan 2019 (+206% cumulative increase) |
+| **Annual Inflation (YoY)** | **14.1%** | Down from the **40.3%** peak in September 2023 |
+| **Monthly Inflation (MoM)** | **1.66%** | Single-month change vs. October 2026 |
+| **Real Value of 100 EGP** | **32.69 EGP** | In January 2019 prices (306 EGP needed to match 2019 basket) |
+| **Top Current Drivers (YoY)** | **Housing (22.2%) & Education (20.0%)** | Both now outpace Food & Beverages (12.8% YoY) |
+| **Largest Historical Driver** | **Food & Beverages (42%)** | Lifted the CPI by 82.5 of 195.8 points since 2020 (72.06% of 2023 inflation) |
+| **Urban vs. Rural Shift** | **Urban 14.3% vs. Rural 13.9%** | Rural led during the surge (45/87 months); Urban led every month in the last 12 months |
+
+---
+
+## 🏗️ End-to-End Pipeline Architecture
+
+1. **Excel (Single Source of Truth & Verification Layer):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
+2. **Python & AI Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
+3. **Power BI (Interactive Executive Dashboard):** 5 executive KPI cards, 5 analytical visuals, and dynamic slicers for Region, Year, Month, and CPI Hierarchy Level (Headline → Division → Group → Sub-group).
+4. **Interactive Web Application (`Egypt_Inflation_2019_2026_EN.html`):** Standalone 23-view dark-mode web experience featuring heatmaps, seasonality analysis, a live Purchasing Power Calculator, and a 72-series Item Explorer.
+5. **Executive Presentation (`Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf` & `.pptx`):** 29-slide narrative from 20,407 raw rows to 10 practical personal-finance recommendations.
+
+---
+
+## 📂 Repository Structure
+
+```text
+egypt-inflation-analysis-2019-2026/
+├── data/
+│   └── cpi_egypt_2019_2026.xlsx              # Master dataset (20,407 rows, CAPMAS series + computed columns)
+├── excel/
+│   └── README.md                             # Cleaning notes; the workbook itself lives in data/
+├── power-bi/
+│   ├── dashboard_preview.png                 # Final dark-theme dashboard screenshot
+│   ├── dashboard_kpis.png                    # The five KPI tiles
+│   └── dashboard_charts.png                  # The five charts
+├── python/
+│   └── README.md                             # Analysis script being added
+├── web/
+│   └── Egypt_Inflation_2019_2026_EN.html     # 23-view interactive web dashboard
+├── presentation/
+│   ├── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf
+│   ├── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pptx
+│   ├── Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf
+│   └── Egypt_Inflation_Analysis_2019_2026_AR_Pro.pptx
+├── index.html                                # Same page as web/, served by GitHub Pages
+└── README.md
+```
+
+The Power BI report (.pbix) and the Python script are being added.
+
+---
+
+## 🎯 10 Actionable Recommendations
+
+1. **Avoid Holding Cash** — Convert idle cash into value-preserving assets such as gold.
+2. **Maintain a Disciplined Monthly Budget** — Track Food & Housing first (~54% of household spend).
+3. **Build an Emergency Fund** — Target 3–6 months of core living expenses.
+4. **Buy for Need, Not for Discounts** — Avoid impulse spending disguised as sales.
+5. **Avoid Consumer Debt** — High interest compounds purchasing-power erosion.
+6. **Compare Prices Regularly** — Price dispersion widens sharply during inflation waves.
+7. **Invest in High-Income Skills** — Grow earning power faster than annual inflation (14.1%).
+8. **Diversify Assets** — Avoid concentration in a single asset class.
+9. **Save First** — Pay yourself first before discretionary spending.
+10. **Think Long-Term** — Base financial decisions on data, not short-term emotions.
+
+---
+
+## 📚 Data Source & Methodology Note
+* **Primary Source:** Central Agency for Public Mobilization and Statistics (**CAPMAS**) Monthly Consumer Price Index (Base 2018/2019 = 100).
+* **Methodology Transparency:** Division contributions are printed to one decimal and sum to **14.4 points** as printed (**14.5** before rounding). The **14.1%** headline is CAPMAS's own aggregation with reference-period weights; each contribution here is weight × annual change, a linear approximation of it. The 0.4-point gap follows from that approximation, not from rounding — it is set out on Slide 23.
+
+---
+
+## 🔗 Live Links
+* **Interactive Web App:** https://saad1939.github.io/egypt-inflation-analysis-2019-2026/
+* **English deck (PDF):** [presentation/Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf](presentation/Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf)
+* **Arabic deck (PDF):** [presentation/Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf](presentation/Egypt_Inflation_Analysis_2019_2026_AR_Pro.pdf)
+
+---
+
+## 👥 Team
+Built with pride by our **1st-Place NTI Graduation Project Team**.
