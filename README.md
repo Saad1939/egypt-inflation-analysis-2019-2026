@@ -57,24 +57,26 @@ egypt-inflation-analysis-2019-2026/
 ├── data/
 │   └── cpi_egypt_2019_2026.xlsx              # Master dataset (20,407 rows, CAPMAS series + computed columns)
 ├── excel/
-│   └── README.md                             # Cleaning notes; the workbook itself lives in data/
+│   ├── README.md                             # Cleaning and verification notes
+│   └── egypt_cpi_analysis.xlsx               # Excel analysis workbook
 ├── power-bi/
+│   ├── README.md                             # Dashboard notes
 │   ├── egypt_inflation_dashboard.pbix        # The Power BI report
 │   ├── dashboard_preview.png                 # Final dark-theme dashboard screenshot
 │   ├── dashboard_kpis.png                    # The five KPI tiles
 │   └── dashboard_charts.png                  # The five charts
 ├── python/
-│   └── README.md                             # Analysis script being added
+│   ├── README.md                             # How to run the analysis
+│   └── inflation_analysis.py                 # Repeatable analytics script
 ├── web/
 │   └── Egypt_Inflation_2019_2026_EN.html     # 23-view interactive web dashboard
 ├── presentation/
 │   ├── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf
 │   └── Egypt_Inflation_Analysis_2019_2026_EN_Pro.pptx
 ├── index.html                                # Same page as web/, served by GitHub Pages
+├── requirements.txt                          # Python dependencies
 └── README.md
 ```
-
-The Python script is being added.
 
 ---
 
