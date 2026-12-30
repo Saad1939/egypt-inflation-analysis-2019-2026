@@ -43,7 +43,7 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 ## 🏗️ End-to-End Pipeline Architecture
 
 1. **Excel (Single Source of Truth & Verification Layer, [`excel/egypt_cpi_analysis.xlsx`](excel/egypt_cpi_analysis.xlsx)):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
-2. **Python & AI Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
+2. **Python & AI Script (Repeatable Analytics Engine, [`python/inflation_analysis.py`](python/inflation_analysis.py)):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
 3. **Power BI (Interactive Executive Dashboard):** 5 executive KPI cards, 5 analytical visuals, and dynamic slicers for Region, Year, Month, and CPI Hierarchy Level (Headline → Division → Group → Sub-group).
 4. **Interactive Web Application (`Egypt_Inflation_2019_2026_EN.html`):** Standalone 23-view dark-mode web experience featuring heatmaps, seasonality analysis, a live Purchasing Power Calculator, and a 72-series Item Explorer.
 5. **Executive Presentation (`Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf` & `.pptx`):** 29-slide narrative from 20,407 raw rows to 10 practical personal-finance recommendations.
@@ -65,7 +65,8 @@ egypt-inflation-analysis-2019-2026/
 │   ├── dashboard_kpis.png                    # The five KPI tiles
 │   └── dashboard_charts.png                  # The five charts
 ├── python/
-│   └── README.md                             # Analysis script being added
+│   ├── inflation_analysis.py                 # One script, prints every number in the deck
+│   └── README.md                             # What it prints and how to run it
 ├── web/
 │   └── Egypt_Inflation_2019_2026_EN.html     # 23-view interactive web dashboard
 ├── presentation/
@@ -74,8 +75,6 @@ egypt-inflation-analysis-2019-2026/
 ├── index.html                                # Same page as web/, served by GitHub Pages
 └── README.md
 ```
-
-The Python script is being added.
 
 ---
 
