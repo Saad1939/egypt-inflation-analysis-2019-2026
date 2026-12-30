@@ -6,4 +6,4 @@ Dashboard images from the November 2026 build.
 - `dashboard_kpis.png` — the five KPI tiles.
 - `dashboard_charts.png` — the five charts.
 
-The Power BI file (.pbix) is being added.
+`egypt_inflation_dashboard.pbix` — the Power BI report: three pages, five KPI cards, five charts and the Region / Year / Month / Hierarchy slicers.
