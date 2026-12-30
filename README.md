@@ -113,4 +113,4 @@ Built with pride by our **1st-Place NTI Graduation Project Team**:
 - Ahmed Mansour
 - Abdullah Saad
 - Mahmoud Abo-Seada
-- Saad Ezzat Shalaby
+- Saad Ezzat Shalaby — Analysis, modeling and visualization. Cleaned and modeled the CAPMAS CPI series (Jan 2019 – Nov 2026, 20,407 monthly observations across 12 divisions), built the Excel analysis layer, the Python pipeline and the Power BI dashboard.
