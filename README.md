@@ -106,4 +106,9 @@ The Python script is being added.
 ---
 
 ## 👥 Team
-Built with pride by our **1st-Place NTI Graduation Project Team**.
+Built with pride by our **1st-Place NTI Graduation Project Team**:
+
+- Ahmed Mansour
+- Abdullah Saad
+- Mahmoud Abo-Seada
+- Saad Ezzat Shalaby
