@@ -6,7 +6,7 @@
 ![Tools](https://img.shields.io/badge/Excel-Data_Verification-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-Analytics_%26_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Executive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Web App](https://img.shields.io/badge/Web_App-23_Interactive_Views-0F1830?style=for-the-badge&logo=html5&logoColor=white)
+[![Web App](https://img.shields.io/badge/Web_App-23_Interactive_Views-0F1830?style=for-the-badge&logo=html5&logoColor=white)](https://saad1939.github.io/egypt-inflation-analysis-2019-2026/)
 
 ---
 
