@@ -4,7 +4,7 @@
 > **From 20,407 Rows of CPI Data to Actionable Financial Decisions**
 
 ![Tools](https://img.shields.io/badge/Excel-Data_Verification-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-Analytics_%26_AI-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Analytics-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-Executive_Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 [![Web App](https://img.shields.io/badge/Web_App-23_Interactive_Views-0F1830?style=for-the-badge&logo=html5&logoColor=white)](https://saad1939.github.io/egypt-inflation-analysis-2019-2026/)
 
@@ -43,7 +43,7 @@ By November 2026, the real purchasing power of **100 EGP** dropped to **32.69 EG
 ## 🏗️ End-to-End Pipeline Architecture
 
 1. **Excel (Single Source of Truth & Verification Layer):** Consolidated 95 months of CAPMAS monthly CPI data (2019–2026), linked the 2010 and 2018/19 series, recovered missing rural records, and documented every row's series origin.
-2. **Python & AI Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
+2. **Python Script (Repeatable Analytics Engine):** Automated all five core analytical modules (General Index, Division Contributions, Food Sub-groups, Real Purchasing Power, and Urban vs. Rural comparisons) with zero manual copy-paste.
 3. **Power BI (Interactive Executive Dashboard):** 5 executive KPI cards, 5 analytical visuals, and dynamic slicers for Region, Year, Month, and CPI Hierarchy Level (Headline → Division → Group → Sub-group).
 4. **Interactive Web Application (`Egypt_Inflation_2019_2026_EN.html`):** Standalone 23-view dark-mode web experience featuring heatmaps, seasonality analysis, a live Purchasing Power Calculator, and a 72-series Item Explorer.
 5. **Executive Presentation (`Egypt_Inflation_Analysis_2019_2026_EN_Pro.pdf` & `.pptx`):** 29-slide narrative from 20,407 raw rows to 10 practical personal-finance recommendations.
